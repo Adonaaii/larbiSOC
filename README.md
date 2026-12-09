@@ -5,6 +5,7 @@ A Python and Flask lab for triaging alerts from sample web access logs. The anal
 - [Detection rules](SentinelSOC/rules.py)
 - [Incident correlation and scoring](SentinelSOC/analyzer.py)
 - [Dashboard template](SentinelSOC/templates/dashboard.html)
+- [Sample-log triage results](docs/sample-log-triage.md)
 
 ## Run locally
 
